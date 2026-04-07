@@ -1,0 +1,13 @@
+**Score (0–10):** 8.5  
+**Decision:** HIRE  
+**Reasons:**
+- Strong foundational cybersecurity education with relevant coursework (ITC 101, digital systems) and demonstrated commitment to the field; clear trajectory toward professional readiness
+- Excellent soft skills demonstrated through Eagle Scout project management, missionary leadership experience, and team captain role—exactly what SOC environments need for effective communication and incident coordination
+- Practical technical skills in Linux, Python, and Wireshark align well with SOC work; bonus: multilingual fluency (Spanish and Japanese) is a real asset for global security operations and diverse team dynamics
+
+---
+
+**Assessment:**  
+Oliver is a solid candidate with genuine passion for cybersecurity and leadership chops that many interns lack. His background shows maturity, discipline, and the ability to manage complex projects. The technical foundation is there, and his soft skills are *exceptional* for an internship role—most interns don't bring this level of organizational and communication experience. He's available for a part-time role during the semester, which is workable. This is someone who will onboard well, take initiative, and grow fast in a SOC environment.
+
+**Recommendation:** Move forward with an interview. His track record suggests he'll be a reliable, engaged team member who brings more than just technical capability.
